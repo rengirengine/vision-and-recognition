@@ -13,11 +13,7 @@ The CNN scored highest after 5 epochs. At 10 and 20 epochs, test accuracy fell a
 Employee experience level
 I trained the SVM on the 2024 Salary Insights by Job Role dataset to predict four experience levels (entry, mid, senior, and executive). I used experience_level as the target, one-hot encoded the categorical inputs, standardized salary, and dropped free-text fields and redundant salary columns.
 
-The best overall accuracy was about 68% at C = 100. Predicting “senior” for everyone would yield the score about 64.5%, the share of senior employees in the dataset. With default weights, the SVM identified 95% of seniors. Balancing the class weights helped it recognize entry-level and executive employee classes. Here is a summary:
-Metric	Default weights	Balanced weights
-Overall accuracy	68%	49%
-Entry-level recall	16%	61%
-Executive recall	2%	48%
+The best overall accuracy was about 68% at C = 100. Predicting “senior” for everyone would yield the score about 64.5%, the share of senior employees in the dataset. With default weights, the SVM identified 95% of seniors. Balancing the class weights helped it recognize entry-level and executive employee classes.
 
 
 ## Running the notebooks
