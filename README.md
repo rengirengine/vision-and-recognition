@@ -1,4 +1,4 @@
-Vision and Recognition 2025–26
+# Vision and Recognition 2025–26
 
 Two classification tasks for my final course project. I used neural networks to identify cats and dogs in photos and a support vector machine (SVM) to predict an employee’s experience level from salary and job information.
 Cats and dogs
@@ -20,7 +20,7 @@ Entry-level recall	16%	61%
 Executive recall	2%	48%
 
 
-Running the notebooks
+## Running the notebooks
 Both notebooks run from top to bottom in Google Colab. I ran the final neural-network experiments on the university GPU cluster using SLURM.
 Notebook	Data and runtime
 Classification_MLP.ipynb	Upload dogs-vs-cat-small.zip or mount the Drive folder containing it. Select a GPU runtime. The notebook installs PyTorch Lightning and unpacks the images.
